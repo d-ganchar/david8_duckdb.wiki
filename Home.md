@@ -12,9 +12,12 @@ from david8_duckdb import get_qb
 qb = get_qb()
 ```
 
-Implementations:
+### Implementations
 
-[File loading](https://duckdb.org/docs/stable/data/overview), see [test_select.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_select.py)
+| Description   |      Examples / Tests      |
+|----------|:--------:|
+| `SELECT` from files: `csv`, `json`, `json_objects`, `ndjson_objects`, `json_objects_auto`, `parquet`, `xlsx`, see [File loading](https://duckdb.org/docs/stable/data/overview) | [test_select.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_select.py) |
+| [COPY TO](https://duckdb.org/docs/stable/sql/statements/copy#copy--to) | [test_copy_to.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_copy_to.py)
 
 ### etc
 
