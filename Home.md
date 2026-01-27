@@ -1,10 +1,10 @@
-### Install:
+### Install
 
 ```bash
 $ pip install david8-duckdb
 ```
 
-### Query example:
+### Query example
 
 ```python
 from david8.predicates import ne, ne_c
