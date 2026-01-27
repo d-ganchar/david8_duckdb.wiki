@@ -72,3 +72,4 @@ print(query.get_tuple_parameters())  # ('v1',)
 ### etc
 
 - [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones) / [Releases](https://github.com/d-ganchar/david8_duckdb/Releases)
+- [david8](https://github.com/d-ganchar/david8/wiki) Wiki
