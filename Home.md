@@ -1,4 +1,4 @@
-### To install:
+### Install:
 
 ```bash
 $ pip install david8-duckdb
