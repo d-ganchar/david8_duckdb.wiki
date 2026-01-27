@@ -1,4 +1,10 @@
-Query example:
+### To install:
+
+```bash
+$ pip install david8-duckdb
+```
+
+### Query example:
 
 ```python
 from david8.predicates import ne, ne_c
@@ -56,20 +62,6 @@ print(query.get_sql())
 print(query.get_tuple_parameters())  # ('v1',)
 ```
 
-To install:
-
-```bash
-$ pip install david8-duckdb
-```
-
-To init DuckDB query builder:
-
-```python
-from david8_duckdb import get_qb
-
-qb = get_qb()
-```
-
 ### Implementations
 
 | Description   |      Examples / Tests      |
@@ -79,4 +71,4 @@ qb = get_qb()
 
 ### etc
 
-- [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones) / [releases](https://github.com/d-ganchar/david8_duckdb/Releases)
+- [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones) / [Releases](https://github.com/d-ganchar/david8_duckdb/Releases)
