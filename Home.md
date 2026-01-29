@@ -73,6 +73,7 @@ See:
 
 - [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
 - [DQL](https://github.com/d-ganchar/david8_duckdb/wiki/DQL)
+- [tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
 
 ### etc
 
