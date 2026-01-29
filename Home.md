@@ -71,8 +71,8 @@ print(query.get_tuple_parameters())  # ('v1',)
 
 See:
 
-- [DML](../DML)
-- [DQL](../DQL)
+- [DML](../../wiki/DML)
+- [DQL](../../wiki/DQL)
 
 ### etc
 
