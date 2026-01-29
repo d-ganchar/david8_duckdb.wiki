@@ -71,8 +71,8 @@ print(query.get_tuple_parameters())  # ('v1',)
 
 See:
 
-- [DML](../../wiki/DML)
-- [DQL](../../wiki/DQL)
+- [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
+- [DQL](https://github.com/d-ganchar/david8_duckdb/wiki/DQL)
 
 ### etc
 
