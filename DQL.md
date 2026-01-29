@@ -60,3 +60,14 @@ query = (
 ```
 
 See [test_dql.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_dql.py)
+
+### JOINS
+
+[positional](https://duckdb.org/docs/stable/sql/query_syntax/from#positional-joins)
+
+```python
+from david8_duckdb.joins import positional
+
+qb.select('*').from_table('table1').join(positional('pos_table')).get_sql()
+# SELECT * FROM table1 POSITIONAL JOIN pos_table
+```
