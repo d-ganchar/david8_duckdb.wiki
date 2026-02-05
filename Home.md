@@ -69,13 +69,10 @@ print(query.get_tuple_parameters())  # ('v1',)
 | [COPY TO](https://duckdb.org/docs/stable/sql/statements/copy#copy--to) | [test_copy_to.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_copy_to.py) |
 | [EXPORT / IMPORT DB](https://duckdb.org/docs/stable/sql/statements/export) | [test_export_db.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_export_db.py)
 
-See:
+### Links
 
 - [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
 - [DQL](https://github.com/d-ganchar/david8_duckdb/wiki/DQL)
-- [tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
-
-### etc
-
+- [Tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
 - [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones) / [Releases](https://github.com/d-ganchar/david8_duckdb/Releases)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
