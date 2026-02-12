@@ -1,6 +1,6 @@
 [![Coverage Status](https://img.shields.io/coverallsCoverage/github/d-ganchar/david8_duckdb.svg?branch=badge&logo=google-analytics)](https://coveralls.io/github/d-ganchar/david8_duckdb?branch=master)
 [![PyPi](https://img.shields.io/pypi/v/david8_duckdb.svg?logo=pypi&logoColor=FFE200)](https://pypi.org/project/david8-duckdb/)
 [![Python versions](https://img.shields.io/pypi/pyversions/david8_duckdb.svg?logo=python&logoColor=81B441)](https://github.com/d-ganchar/david8_duckdb/blob/main/pyproject.toml)
-[![Total downloads](https://static.pepy.tech/badge/david8_duckdb)](https://pepy.tech/projects/david8_duckdb?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line&versions=0.1.0b1%2C0.3.0b1%2C0.2.0b1)
-[![Monthly downloads](https://img.shields.io/pypi/dm/david8_duckdb.svg?cacheSeconds=3600)](https://pepy.tech/projects/david8_duckdb?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=monthly&viewType=line&versions=0.1.0b1%2C0.3.0b1%2C0.2.0b1)
+[![Total downloads](https://static.pepy.tech/badge/david8_duckdb)](https://pepy.tech/projects/david8_duckdb?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line)
+[![Monthly downloads](https://img.shields.io/pypi/dm/david8_duckdb.svg?cacheSeconds=3600)](https://pepy.tech/projects/david8_duckdb?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=monthly&viewType=line)
 [![Code size](https://img.shields.io/github/languages/code-size/d-ganchar/david8_duckdb.svg?logo=Dropbox&logoColor=ACD2F6)](https://github.com/d-ganchar/david8_duckdb/tree/master/david8_duckdb)
