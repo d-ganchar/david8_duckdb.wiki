@@ -69,6 +69,14 @@ print(query.get_tuple_parameters())  # ('v1',)
 | [COPY TO](https://duckdb.org/docs/stable/sql/statements/copy#copy--to) | [test_copy_to.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_copy_to.py) |
 | [EXPORT / IMPORT DB](https://duckdb.org/docs/stable/sql/statements/export) | [test_export_db.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_export_db.py)
 
+### Functions
+
+| Description   |      Examples / Tests      |  module |
+|----------|:-------------:|------:|
+| [json](https://duckdb.org/docs/stable/data/json/json_functions) | [test_functions_json.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_json.py) | [functions_json.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_json.py) |
+| [timestamp](https://duckdb.org/docs/stable/sql/functions/timestamp) | [test_functions_ts.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_ts.py) | [functions_ts.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_ts.py) |
+| [Regular Expressions](https://duckdb.org/docs/stable/sql/functions/regular_expressions) | [test_functions_reg_ex.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_reg_ex.py) | [functions_reg_ex.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_reg_ex.py) |
+
 ### Links
 
 - [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
