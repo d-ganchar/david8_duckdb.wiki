@@ -1,5 +1,5 @@
 [![Coverage Status](https://img.shields.io/coverallsCoverage/github/d-ganchar/david8_duckdb.svg?branch=badge&logo=google-analytics)](https://coveralls.io/github/d-ganchar/david8_duckdb?branch=master)
 [![PyPi](https://img.shields.io/pypi/v/david8_duckdb.svg?logo=pypi&logoColor=FFE200)](https://pypi.org/project/david8-duckdb/)
 [![Python versions](https://img.shields.io/pypi/pyversions/david8_duckdb.svg?logo=python&logoColor=81B441)](https://github.com/d-ganchar/david8_duckdb/blob/main/pyproject.toml)
-[![Downloads](https://img.shields.io/badge/3k+-downloads-blue)](https://clickpy.clickhouse.com/dashboard/david8-duckdb)
+[![Downloads](https://img.shields.io/badge/Downloads-yellow)](https://clickpy.clickhouse.com/dashboard/david8-duckdb)
 [![Code size](https://img.shields.io/github/languages/code-size/d-ganchar/david8_duckdb.svg?logo=Dropbox&logoColor=ACD2F6)](https://github.com/d-ganchar/david8_duckdb/tree/master/david8_duckdb)
