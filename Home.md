@@ -6,6 +6,8 @@ $ pip install david8-duckdb
 
 :bulb: [See](https://github.com/d-ganchar/david8/wiki/Quick-Start) how to enable logging and format SQL
 
+:bulb: Use the [breaking change](https://github.com/d-ganchar/david8_duckdb/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22breaking%20change%22) label to track backward-incompatible changes across future [releases](https://github.com/d-ganchar/david8_duckdb/releases)
+
 ### Query example
 
 ```python
@@ -71,18 +73,10 @@ print(query.get_tuple_parameters())  # ('v1',)
 | [COPY TO](https://duckdb.org/docs/stable/sql/statements/copy#copy--to) | [test_copy_to.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_copy_to.py) |
 | [EXPORT / IMPORT DB](https://duckdb.org/docs/stable/sql/statements/export) | [test_export_db.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_export_db.py)
 
-### Functions
-
-| Description   |      Examples / Tests      |  module |
-|----------|:-------------:|------:|
-| [json](https://duckdb.org/docs/stable/data/json/json_functions) | [test_functions_json.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_json.py) | [functions_json.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_json.py) |
-| [timestamp](https://duckdb.org/docs/stable/sql/functions/timestamp) | [test_functions_ts.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_ts.py) | [functions_ts.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_ts.py) |
-| [Regular Expressions](https://duckdb.org/docs/stable/sql/functions/regular_expressions) | [test_functions_reg_ex.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions_reg_ex.py) | [functions_reg_ex.py](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions_reg_ex.py) |
-
 ### Links
 
 - [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
 - [DQL](https://github.com/d-ganchar/david8_duckdb/wiki/DQL)
 - [Tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
-- [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones) / [Releases](https://github.com/d-ganchar/david8_duckdb/Releases)
+- [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
