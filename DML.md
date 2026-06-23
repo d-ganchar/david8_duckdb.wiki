@@ -4,11 +4,10 @@ An example of how to update `PostgreSQL` table via `csv` file + `MERGE INTO`
 
 ```python
 import duckdb
-from david8.expressions import param
+from david8.expressions import param as p
 from david8.predicates import eq, ne
-from david8.logical_operators import or_
+from david8.logical_operators import or_, and_
 from david8_duckdb import get_qb
-
 
 con = duckdb.connect()
 con.execute('INSTALL postgres')
@@ -19,7 +18,6 @@ con.execute("""
     (TYPE postgres);
 """)
 
-qb = get_qb()
 query = (qb
     .merge_into('pg.metrics')
     .using(
@@ -29,11 +27,11 @@ query = (qb
     )
     .update_when_matched(
         or_(eq('name', 'a'), eq('name', 'b')),
-        {'score': param(3)}
+        {'score': p(3)}
     )
     .update_when_matched(
         and_(eq('name', 'c')),
-        {'score': param(4)}
+        {'score': p(4)}
     )
 ).get_sql()
 
