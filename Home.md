@@ -80,3 +80,15 @@ print(query.get_tuple_parameters())  # ('v1',)
 - [Tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
 - [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
+
+### Package Structure
+```bash
+├── core                     # core extension
+├── functions_json.py        # Deprecated since 0.5.0b1, will be removed in 0.1.0. Use functions.py
+├── functions_reg_ex.py      # Deprecated since 0.5.0b1, will be removed in 0.1.0. Use functions.py
+├── functions_ts.py          # Deprecated since 0.5.0b1, will be removed in 0.1.0. Use functions.py
+# public API
+├── functions.py             # duckdb functions: age(), json_extract()...
+├── joins.py                 # duckdb joins: positional()...
+└── protocols
+```
