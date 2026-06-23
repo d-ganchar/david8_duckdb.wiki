@@ -1,4 +1,4 @@
-### [MERGE INTO](https://duckdb.org/docs/stable/sql/statements/merge_into)
+### MERGE INTO
 
 An example of how to update `PostgreSQL` table via `csv` file + `MERGE INTO`
 
