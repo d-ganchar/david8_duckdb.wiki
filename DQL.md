@@ -1,4 +1,4 @@
-### [File loading](https://duckdb.org/docs/stable/data/overview)
+### FILE LOADING
 
 The query builder implements an interface for generation queries over file-based data sources, examples:
 
@@ -15,7 +15,7 @@ qb.select('*').from_xlsx('test.xlsx')
 
 See [test_select.py](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_select.py)
 
-### [Pivot](https://duckdb.org/docs/stable/sql/statements/pivot) / [Unpivot](https://duckdb.org/docs/stable/sql/statements/unpivot)
+### PIVOT / UNPIVOT
 
 ```python
 from david8.functions import sum_
@@ -29,8 +29,6 @@ query = (
         sum_('population').as_('max'),
     )
     .group_by('country')
-    .order_by('total')
-    .order_by('country', desc=False)
     .limit(10)
 ).get_sql()
 
@@ -38,7 +36,7 @@ query = (
 # ON country, name
 # USING sum(population) AS total, sum(population) AS max
 # GROUP BY country
-# ORDER BY total DESC, country
+# ORDER BY country
 # LIMIT 10
 
 (
@@ -47,7 +45,6 @@ query = (
     .on('jan', 'feb', 'mar', 'apr', 'may', 'jun')
     .into('month', 'sales')
     .order_by('sales')
-    .order_by('month', desc=False)
     .limit(10)
 ).get_sql()
 
@@ -55,7 +52,7 @@ query = (
 #  ON jan, feb, mar, apr, may, jun
 #  INTO NAME month
 #  VALUE sales
-#  ORDER BY sales DESC, month
+#  ORDER BY sales
 #  LIMIT 10
 ```
 
@@ -71,3 +68,7 @@ from david8_duckdb.joins import positional
 qb.select('*').from_table('table1').join(positional('pos_table')).get_sql()
 # SELECT * FROM table1 POSITIONAL JOIN pos_table
 ```
+
+### Functions
+
+See [functions](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions.py) and [test_functions](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions.py)
