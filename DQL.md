@@ -69,6 +69,53 @@ qb.select('*').from_table('table1').join(positional('pos_table')).get_sql()
 # SELECT * FROM table1 POSITIONAL JOIN pos_table
 ```
 
+### EXCLUDE
+
+```python
+from david8_duckdb.expressions import columns
+
+qb.select(exclude('salary', 'ssn')) # SELECT * EXCLUDE (salary, ssn)
+```
+
+### REPLACE
+
+```python
+from david8.functions import trim
+from david8_duckdb.expressions import replace
+
+qb.select(replace(
+    trim('col1').as_('col1'),
+    trim('col2').as_('col2'),
+))
+# SELECT * REPLACE (trim(col1) AS col1, trim(col2) AS col2)
+```
+
+### RENAME
+
+```python
+from david8_duckdb.expressions import replace
+
+qb.select(rename(
+    ('a', 'b'),
+    ('c', 'd'),
+))
+# SELECT * RENAME (a AS b, c AS d)
+```
+
+### COLUMNS
+
+```python
+from david8_duckdb.expressions import columns
+from david8.expressions import val as v
+from david8.functions import trim
+from david8.predicates import is_null
+
+qb.select(columns('*'))                # SELECT COLUMNS(*)
+qb.select(columns(v('(id|numbers?)'))) # SELECT COLUMNS('(id|numbers?)')
+qb.select(trim(columns('*')))          # SELECT trim(COLUMNS(*))
+qb.select(is_null(columns('*')))       # SELECT COLUMNS(*) IS NULL
+```
+
 ### Functions
 
 See [functions](https://github.com/d-ganchar/david8_duckdb/blob/main/david8_duckdb/functions.py) and [test_functions](https://github.com/d-ganchar/david8_duckdb/blob/main/tests/test_functions.py)
