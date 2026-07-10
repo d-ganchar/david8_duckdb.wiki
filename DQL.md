@@ -72,18 +72,18 @@ qb.select('*').from_table('table1').join(positional('pos_table')).get_sql()
 ### EXCLUDE
 
 ```python
-from david8_duckdb.expressions import columns
+from david8_duckdb.expressions import exclude as e
 
-qb.select(exclude('salary', 'ssn')) # SELECT * EXCLUDE (salary, ssn)
+qb.select(e('salary', 'ssn')) # SELECT * EXCLUDE (salary, ssn)
 ```
 
 ### REPLACE
 
 ```python
 from david8.functions import trim
-from david8_duckdb.expressions import replace
+from david8_duckdb.expressions import replace as r
 
-qb.select(replace(
+qb.select(r(
     trim('col1').as_('col1'),
     trim('col2').as_('col2'),
 ))
@@ -93,9 +93,9 @@ qb.select(replace(
 ### RENAME
 
 ```python
-from david8_duckdb.expressions import replace
+from david8_duckdb.expressions import rename as r
 
-qb.select(rename(
+qb.select(r(
     ('a', 'b'),
     ('c', 'd'),
 ))
