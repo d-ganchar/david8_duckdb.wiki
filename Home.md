@@ -1,17 +1,3 @@
-### Install and Initialization
-
-```bash
-$ pip install david8-duckdb
-```
-
-```python
-from david8_duckdb import get_qb
-
-qb = get_qb()
-```
-
-:bulb: [See](https://github.com/d-ganchar/david8/wiki/Quick-Start) **core API** and how to enable logging and format SQL
-
 :bulb: Use the [breaking change](https://github.com/d-ganchar/david8_duckdb/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22breaking%20change%22) label to track backward-incompatible changes across future [releases](https://github.com/d-ganchar/david8_duckdb/releases)
 
 ### Query example
@@ -72,13 +58,12 @@ print(query.get_sql())
 print(query.get_tuple_parameters())  # ('v1',)
 ```
 
+See [docs](https://d-ganchar.github.io/david8/)
+
 ### Links
 
-- [DML](https://github.com/d-ganchar/david8_duckdb/wiki/DML)
-- [DQL](https://github.com/d-ganchar/david8_duckdb/wiki/DQL)
-- [SQL Statements](https://github.com/d-ganchar/david8_duckdb/wiki/SQL-Statements)
 - [Tests](https://github.com/d-ganchar/david8_duckdb/tree/main/tests)
-- [Issues](https://github.com/d-ganchar/david8_duckdb/issues) / [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones)
+- [Milestones](https://github.com/d-ganchar/david8_duckdb/milestones)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
 
 ### Package Structure
